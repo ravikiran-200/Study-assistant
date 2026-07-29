@@ -46,3 +46,5 @@ Type or paste study notes into the box and click "Generate Assistant Tools." Fli
 ## Requirements
 - Node.js installed (v18 or newer): https://nodejs.org
 - A free Groq API key
+### Deployed Link 
+- https://studyassista.netlify.app/
